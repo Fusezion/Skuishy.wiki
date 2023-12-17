@@ -2,7 +2,7 @@
 Tutorial for making a biome
 In order to make a biome, you need to use the SecCreateBiome section.
 ## Syntax:
-```livescript
+```vb
 (create|make) [a] [new] biome for %world%:
     name: %string% # not optional
     temperature: %integer% # not optional
