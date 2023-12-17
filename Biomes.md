@@ -17,7 +17,9 @@ In order to make a biome, you need to use the SecCreateBiome section.
     grass color modifier: %grassmod% # not optional
 ```
 ### Section:
+```livescript
 (create|make) [a] [new] biome for %world%:
+```
 The section that makes the biome (world specific).
 ### Name:
 ```livescript
