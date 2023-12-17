@@ -1,3 +1,3 @@
-Welcome to the Skuishy wiki!
-
-This addon doesn't really need a wiki but I have nothing better to do so I thought it would be nice.
+# Home
+Welcome to the Skuishy Wiki!
+These things are used if you don't know how to do something (Originally made for the biomes section but will likely be used in the future)
