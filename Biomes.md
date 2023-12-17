@@ -74,7 +74,7 @@ The foliage color in the biome, will show the foliage (a.k. leaves) as the speci
     grass color modifier: %grasscolormod% # not optional
 ```
 The grass color modifier of the biome, don't really know what this does.
-### Example:
+## Example:
 
 ```livescript
 some event:
@@ -91,10 +91,10 @@ some event:
         foliage color: blue
         grass color modifier: none
 ```
-### Output:
+## Output:
 ![Biome Showcase](https://github.com/aabssmc/Skuishy/assets/53542804/34217c1f-fe2c-4911-88b2-e6667ab0c3d0)
 
-### Tutorial:
+## Tutorial:
 1. Create the biome with SecCreateBiome.
 2. Reload the skript/script and execute the event to make the biome.
 3. Restart your server.
